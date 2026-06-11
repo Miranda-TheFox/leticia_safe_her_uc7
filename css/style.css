@@ -1,0 +1,35 @@
+h1 {
+    text-align: center;
+    font-family: 'Time New Roman', Times, serif;
+}
+
+button {
+    width: 500px;
+    height: 100px;
+    background-color: rgb(185, 109, 255);
+    color: white;
+}
+
+.botao {
+    text-align: center;
+    padding: 100px;
+}
+
+.imagem {
+    text-align: center;
+}
+
+.imagem2 {
+    text-align: center;
+}
+
+.icones {
+    display: flex;
+    justify-content: flex-end;
+    grid-auto-flow: 15px;
+}
+
+p {
+ text-align: center;
+ color:dimgray
+}
